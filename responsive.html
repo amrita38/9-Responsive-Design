@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-size: 20px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            border: 1px solid black;
+            height: 5vh;
+            background-color: black;
+        }
+
+        .container {
+            border: 2px solid red;
+            display: flex;
+
+        }
+
+        .content {
+            border: 1px solid blue;
+            height: 90vh;
+            width: 75vw;
+            padding: 10px;
+        }
+
+        .lefNav {
+            border: 1px solid green;
+            height: 90vh;
+            width: 25vw;
+        }
+
+        .footer {
+            border: 1px solid black;
+            height: 5vh;
+        }
+
+        .navItems {
+            display: flex;
+            list-style: none;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        .navItem {
+            margin: 10px;
+            font-weight: 600;
+            color: white;
+
+        }
+
+        .lefNavItems {
+            display: flex;
+            list-style: none;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin: 10px;
+            margin-top: 10vh;
+        }
+
+        .lefNavItem {
+            border: 1px solid lightblue;
+            width: 20vw;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .lefNavItem:hover {
+            background-color: black;
+            color: white;
+
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .content>img {
+            width: 100%;
+
+        }
+
+        @media (max-width:600px) {
+            .header {
+                height: 10vh;
+            }
+
+            .navItems {
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: center;
+
+            }
+           
+
+            .container {
+                flex-direction: column;
+            }
+
+            .lefNav {
+                width: 100vw;
+                height: fit-content;
+            }
+
+            .lefNavItem {
+                width: 70vw;
+                margin-top: -10x;
+            }
+
+            .lefNavItems {
+                margin-top: 30px;
+                margin-bottom: 10px;
+            }
+            .content{
+                width: 100vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <ul class="navItems">
+            <li class="navItem">Home</li>
+            <li class="navItem">About</li>
+            <li class="navItem">Media</li>
+            <li class="navItem">Contact</li>
+            <li class="navItem">Services</li>
+            <li class="navItem">Login</li>
+        </ul>
+    </div>
+    <div class="container">
+        <div class="lefNav">
+            <ul class="lefNavItems">
+                <li class="lefNavItem">HTML</li>
+                <li class="lefNavItem">CSS</li>
+                <li class="lefNavItem">JavaScript</li>
+                <li class="lefNavItem">React Js</li>
+                <li class="lefNavItem">Reudx</li>
+                <li class="lefNavItem">Node js</li>
+                <li class="lefNavItem">MongoDB</li>
+                <li class="lefNavItem">Express JS</li>
+            </ul>
+        </div>
+        <div class="content">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, vitae? Delectus earum eveniet illum eaque
+                nulla repudiandae. Eaque consequatur reprehenderit deleniti dolore hic asperiores voluptatum ipsum
+                eligendi velit quo. Distinctio debitis dolores dolore dicta. Aliquid dignissimos voluptatem hic, iusto
+                magnam dolorem, nostrum distinctio rem sint, quibusdam ipsam numquam tempora consequatu.</p>
+            <img src="./image.png" alt="">
+        </div>
+    </div>
+    <div class="footer">
+        Footer
+    </div>
+</body>
+
+</html>
